@@ -1,0 +1,17 @@
+name: Crawl_Data
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - streamlit
+  - langchain 
+  - selenium
+  - beautifulsoup4
+  - lxml 
+  - html5lib
+  - python-dotenv
+  - pip
+  - pip:
+    - langchain_ollama
+    - validators
